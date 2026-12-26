@@ -2,93 +2,15 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<title>Raro Material · Nueva dirección</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Raro Oficio · Estudio independiente de videojuegos</title>
-<meta name="description" content="Hemos hecho del ocio nuestro oficio. Descubre los juegos de Raro Oficio y lee Las Tantas, nuestro diario de desarrollo.">
 <meta name="theme-color" content="#F9EA44">
+<link rel="canonical" href="https://adrianvegassanchez.github.io/raro-material/">
 <link rel="icon" href="kit/favicon.svg">
-<link rel="stylesheet" href="estilo.css">
-<script defer src="menu.js"></script>
-<script defer src="taller.js"></script>
+<script>location.replace("https://adrianvegassanchez.github.io/raro-material/"+location.search+location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://adrianvegassanchez.github.io/raro-material/"></noscript>
+<style>body{background:#F9EA44;color:black;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;font:20px/1.5 system-ui}a{color:inherit}img{width:min(66vw,320px);margin:auto;display:block}</style>
 </head>
-<body id="inicio">
-<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
-<symbol id="star" viewBox="0 0 40 40"><path fill="currentColor" d="M17 1h6v12l9-9 4 5-10 8h14v6H26l10 9-5 4-8-10v14h-6V26L8 36l-4-4 10-9H0v-6h14L4 8l5-4 8 9Z"/></symbol>
-<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
-<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8"/></symbol>
-<symbol id="up" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
-<symbol id="cross" viewBox="0 0 24 24"><path d="M4 20 20 4M4 4l16 16"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></symbol>
-<symbol id="list" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
-<symbol id="moon" viewBox="0 0 28 28"><path fill="currentColor" stroke="none" d="M14 1A13 13 0 1 0 27 17 11 11 0 0 1 14 1M21 0l1.5 5L28 7l-5.5 1.5L21 14l-2-5.5L14 7l5-2Z"/></symbol>
-</svg>
-<a href="#juegos" class="skip">Saltar a los juegos</a>
-<div class="mast"><header class="wrap top">
-<a href="#inicio" class="logo"><img src="kit/firma-reducida.svg" alt="Raro Oficio · Inicio"></a>
-<nav id="menu" aria-label="Navegación principal">
-<a href="#inicio" aria-current="location">Inicio</a>
-<a href="#juegos">Juegos</a>
-<a href="#estudio">El estudio</a>
-<a href="#las-tantas">Las Tantas<svg class="icon"><use href="#moon"/></svg></a>
-</nav>
-<a href="identidad.html" class="press">Kit de prensa <svg class="icon"><use href="#up"/></svg></a>
-<button id="toggle" aria-expanded="false" aria-label="Menú" aria-controls="menu"><svg class="icon"><use href="#list"/></svg></button>
-</header></div>
-<main>
-<div class="bill"><section class="hero wrap" aria-labelledby="name">
-<div class="hero-text">
-<p class="label kicker">Estudio independiente de videojuegos</p>
-<h1 id="name"><picture><source media="(max-width:640px)" srcset="kit/sello.svg"><img src="kit/logotipo.svg" alt="Raro Oficio"></picture></h1>
-<p class="motto">Hemos hecho del ocio nuestro <em>oficio.</em></p>
-<a class="cta" href="#juegos">Ver juegos <svg class="icon"><use href="#down"/></svg></a>
-</div>
-<div class="hero-art" aria-hidden="true"><img src="kit/simbolo-principal.svg" fetchpriority="high" width="1024" height="1012" alt=""></div>
-</section></div>
-<section class="wrap catalog" id="juegos" aria-labelledby="games-title">
-<div class="section-head">
-<h2 id="games-title"><svg class="star" aria-hidden="true"><use href="#star"/></svg>Nuestros juegos</h2>
-<div class="switch" role="group" aria-label="Vista de juegos">
-<button aria-label="Cuadrícula" title="Cuadrícula" aria-pressed="true"><svg class="icon"><use href="#grid"/></svg></button>
-<button aria-label="Lista" title="Lista" aria-pressed="false"><svg class="icon"><use href="#list"/></svg></button>
-</div>
-</div>
-<div class="works" id="catalogo">
-<article id="fierro">
-<a data-game="fierro" class="cover" href="fierro-viejo.html" aria-label="Ficha de Fierro Viejo"><img src="arte/fierro.png" alt="Fierro Viejo" width="1536" height="1024"></a>
-<div class="info"><p class="label">Arcade <span>En desarrollo</span></p><h3>Fierro Viejo</h3><p>Un minuto por las calles de Ciudad de México. ¿Cuántos kilos llevas a la báscula?</p></div>
-<div class="actions"><a href="fierro-viejo.html" class="sheet">Ver ficha</a></div>
-</article>
-<article id="vigilia">
-<a data-game="vigilia" class="cover" href="when-the-lights-die.html" aria-label="Ficha de When the Lights Die"><img src="arte/vigilia.png" alt="When the Lights Die" width="1536" height="1024"></a>
-<div class="info"><p class="label">Terror <span>En desarrollo</span></p><h3 lang="en">When the Lights Die</h3><p>Alguien se mueve cuando se apagan las velas. Encuéntralo antes de que se acabe la cera.</p></div>
-<div class="actions"><a href="when-the-lights-die.html" class="sheet">Ver ficha</a></div>
-</article>
-<article id="timbo">
-<a data-game="timbo" class="cover" href="timbo.html" aria-label="Ficha de TIMBO!"><img src="arte/timbo.png" alt="TIMBO!" width="1536" height="1024"></a>
-<div class="info"><p class="label">Trivia <span>Alpha</span></p><h3>TIMBO!</h3><p>Ordena la historia y pasa la bomba. O juega a solas contra el reloj en Minuto relámpago.</p></div>
-<div class="actions"><a href="timbo.html" class="sheet">Ver ficha</a></div>
-</article>
-</div></section>
-<section class="wrap studio" id="estudio" aria-labelledby="studio-title">
-<figure class="print-card">
-  <div class="label"><span>Raro Oficio</span><span>01 &nbsp; / &nbsp; Mal de ojo</span></div>
-  <img src="kit/sello.svg" alt="Sello Mal de ojo de Raro Oficio">
-  <figcaption>Hemos hecho del ocio nuestro oficio. <svg class="star" aria-hidden="true"><use href="#star"/></svg></figcaption>
-</figure>
-<div><p class="label kicker">El estudio</p>
-<h2 id="studio-title">¿Y si esto fuera un juego?</h2>
-<p>Una camioneta que compra fierro viejo. Una sala de espera a las tres de la mañana. Una discusión sobre qué pasó primero.</p>
-<p>En Raro Oficio buscamos ese instante en que algo cotidiano se convierte en una buena excusa para jugar. Probamos una regla, la ponemos en tus manos y miramos qué haces con ella.</p>
-<a class="inline" href="identidad.html">Conoce el sello <svg class="icon"><use href="#arrow"/></svg></a></div>
-</section>
-<section class="diary" id="las-tantas" aria-labelledby="diary-title">
-<div class="wrap"><div class="section-head"><h2 id="diary-title"><svg class="icon"><use href="#moon"/></svg>Las Tantas</h2><p class="label">Diario de desarrollo</p></div>
-<button data-note="fierro"><span class="label">N.º 03 &nbsp; / &nbsp; Fierro Viejo</span><strong>El pregón que decides guardar</strong><svg class="icon"><use href="#arrow"/></svg></button>
-<button data-note="vigilia"><span class="label">N.º 02 &nbsp; / &nbsp; When the Lights Die</span><strong>¿Cuánto dura un segundo a oscuras?</strong><svg class="icon"><use href="#arrow"/></svg></button>
-<button data-note="timbo"><span class="label">N.º 01 &nbsp; / &nbsp; TIMBO!</span><strong>El problema de saberse la respuesta</strong><svg class="icon"><use href="#arrow"/></svg></button>
-</div>
-</section>
-</main>
-<footer class="wrap"><a href="#inicio" class="logo"><img src="kit/firma-reducida.svg" alt="Raro Oficio · Inicio"></a><a href="identidad.html">Kit de prensa</a><a href="#inicio">Volver arriba <svg class="icon"><use href="#down"/></svg></a></footer>
-<dialog aria-labelledby="dialog-name"><button aria-label="Cerrar" class="close"><svg class="icon"><use href="#cross"/></svg></button><div id="detail"></div></dialog>
-</body></html>
+<body><main><img src="kit/sello.svg" alt="Raro Material"><p>El estudio ha cambiado de dirección.</p>
+<a href="https://adrianvegassanchez.github.io/raro-material/">Ir a Raro Material →</a></main></body>
+</html>
